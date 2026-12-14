@@ -31,43 +31,14 @@ I'm a game developer and information technology student with lots of experience 
   </picture>
 </p>
 
-## 🚀 What I'm working on
-
-### [nodeFlow](https://github.com/N1ppexd/nodeFlow) · [`@n1ppe/nodeflow`](https://www.npmjs.com/package/@n1ppe/nodeflow)
-
-An interactive node graph editor for React, with thin React components on a canvas core.
-
-- **NodeGraph** for free-form graphs with physics, layouts and weighted links, and **FlowChart** for shaped nodes, routed links, auto-layout and a step-by-step runner.
-- A compact text format, Mermaid and DOT export and import, themes, and AI prompts for generating graphs.
-- Works with mouse, keyboard and touch. Try the [live demo](https://n1ppexd.github.io/nodeFlow/).
-
-<a href="https://github.com/N1ppexd/nodeFlow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=N1ppexd&repo=nodeFlow&theme=tokyonight&hide_border=true" alt="nodeFlow repository card" />
-</a>
-
-**Tech:** TypeScript · React · Canvas · Vite
-
-### [Shifter](https://store.steampowered.com/app/1683390/Shifter/) · coming to Steam
-
-My solo, in-development third-person action roguelike, built with Unity and C#. Shift the direction of gravity, fight enemies, and run, fly and fall around a procedurally generated dream world, with unique bosses, weapons and skills.
-
-<a href="https://store.steampowered.com/app/1683390/Shifter/">
-  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683390/capsule_616x353.jpg" alt="Shifter on Steam" width="460" />
-</a>
-<br />
-<a href="https://store.steampowered.com/app/1683390/Shifter/"><img src="https://img.shields.io/badge/Wishlist_on_Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Wishlist Shifter on Steam" /></a>
-
-**Tech:** Unity · C# · Procedural generation
-
 ## 🎮 Game development
 
 | Project | What I did | Links |
 | --- | --- | --- |
+| **Shifter** | My solo game I worked for 5 years. but is currently on pause | [Steam page](https://store.steampowered.com/app/1683390/Shifter/) |
+| **Froggy Daycare** | Cute frog game made by Froggy Team! | [Steam Page](https://store.steampowered.com/app/4521720/Froggy_Daycare/) |
 | **Getting Rid Of It** (Pelifarmi, 2023) | A game where you have to get rid of a body without getting caught! | [Code](https://github.com/N1ppexd/GettingRidOfItCode) · [Play](https://n1ppe.itch.io/getting-rid-of-it) |
 | **Nuclear Fall** (Pelifarmi, 2023) | Post-apocalyptic dice game with procedurally generated hexagon terrain world. | [Code](https://github.com/N1ppexd/NuclearWinterCode) · [Play](https://n1ppe.itch.io/nuclear-fall) |
-| **Froggy Daycare** | [Steam Page](https://store.steampowered.com/app/4521720/Froggy_Daycare/)| |
-
-My game development toolkit includes Unity, C#, Blender, game design and UI design, and procedural generation.
 
 ## 📊 GitHub activity
 
