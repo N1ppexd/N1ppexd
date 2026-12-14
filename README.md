@@ -24,10 +24,6 @@ I'm a game developer and information technology student with lots of experience 
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake.svg" />
