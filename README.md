@@ -20,7 +20,7 @@
 I'm a game developer and information technology student with lots of experience creating games in Unity. I also write a lot of TypeScript and JavaScript, and lately I've been building **nodeFlow**, an npm package for interactive graphs and flowcharts in React.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,blender,ts,js,react,nodejs,vite,docker,npm,linux,python,cpp&perline=11" alt="Unity, C#, Blender, TypeScript, JavaScript, React, Node.js, Vite, Docker, NPM, Linux, Python, C++" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,blender,ts,js,react,nodejs,vite,docker,npm,dotnet,linux,python,cpp&perline=11" alt="Unity, C#, Blender, TypeScript, JavaScript, React, Node.js, Vite, Docker, NPM, .NET, Linux, Python, C++" />
 </p>
 
 <p align="center">
