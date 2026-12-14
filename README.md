@@ -47,10 +47,6 @@ An interactive node graph editor for React, with thin React components on a canv
 
 **Tech:** TypeScript · React · Canvas · Vite
 
-### [Portfolio site](https://github.com/N1ppexd/portfoliosite)
-
-My portfolio, built with React and Vite and deployed to GitHub Pages, with transitions, a glitch effect and a nodeFlow showcase. [Visit it here](https://n1ppexd.github.io/portfoliosite/).
-
 ### [Shifter](https://store.steampowered.com/app/1683390/Shifter/) · coming to Steam
 
 My solo, in-development third-person action roguelike, built with Unity and C#. Shift the direction of gravity, fight enemies, and run, fly and fall around a procedurally generated dream world, with unique bosses, weapons and skills.
@@ -67,11 +63,9 @@ My solo, in-development third-person action roguelike, built with Unity and C#. 
 
 | Project | What I did | Links |
 | --- | --- | --- |
-| **Getting Rid Of It** (Pelifarmi, 2023) | Wrote most of the code in a four-week team project: chop, cook, flush and hide the evidence without the neighbours noticing. | [Code](https://github.com/N1ppexd/GettingRidOfItCode) · [Play](https://n1ppe.itch.io/getting-rid-of-it) |
-| **Nuclear Fall** (Pelifarmi, 2023) | Terrain generation, camera and player movement, random events, a dice roller and fog of war, all in four weeks. | [Code](https://github.com/N1ppexd/NuclearWinterCode) · [Play](https://n1ppe.itch.io/nuclear-fall) |
-| **Froggy Daycare** (Pelifarmi) | One of the four games I made in small teams at Pelifarmi. | |
-| **Fusion Guards** (Seppo Gamesmiths Oy) | Game design and programming, including updating and refactoring the Nakama backend. | |
-| **N1PathGen** | A procedural path generation experiment in Unity. | [Code](https://github.com/N1ppexd/N1PathGen) |
+| **Getting Rid Of It** (Pelifarmi, 2023) | A game where you have to get rid of a body without getting caught! | [Code](https://github.com/N1ppexd/GettingRidOfItCode) · [Play](https://n1ppe.itch.io/getting-rid-of-it) |
+| **Nuclear Fall** (Pelifarmi, 2023) | Post-apocalyptic dice game with procedurally generated hexagon terrain world. | [Code](https://github.com/N1ppexd/NuclearWinterCode) · [Play](https://n1ppe.itch.io/nuclear-fall) |
+| **Froggy Daycare** | [Steam Page](https://store.steampowered.com/app/4521720/Froggy_Daycare/)| |
 
 My game development toolkit includes Unity, C#, Blender, game design and UI design, and procedural generation.
 
