@@ -23,6 +23,18 @@ I'm a game developer and information technology student with lots of experience 
   <img src="https://skillicons.dev/icons?i=unity,cs,blender,ts,js,react,nodejs,vite,kotlin,python,cpp&perline=11" alt="Unity, C#, Blender, TypeScript, JavaScript, React, Node.js, Vite, Kotlin, Python, C++" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake.svg" />
+    <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake.svg" />
+  </picture>
+</p>
+
 ## 🚀 What I'm working on
 
 ### [nodeFlow](https://github.com/N1ppexd/nodeFlow) · [`@n1ppe/nodeflow`](https://www.npmjs.com/package/@n1ppe/nodeflow)
@@ -76,18 +88,6 @@ My game development toolkit includes Unity, C#, Blender, game design and UI desi
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=N1ppexd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake.svg" />
-    <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/N1ppexd/N1ppexd/output/github-snake.svg" />
-  </picture>
 </p>
 
 <p align="center">
