@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://n1ppexd.github.io/portfoliosite/"><img src="https://img.shields.io/badge/Portfolio-2f80ed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://store.steampowered.com/app/1683390/Shifter/"><img src="https://img.shields.io/badge/Shifter_on_Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Shifter on Steam" /></a>
   <a href="https://n1ppe.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
   <a href="https://www.npmjs.com/package/@n1ppe/nodeflow"><img src="https://img.shields.io/npm/v/@n1ppe/nodeflow?style=for-the-badge&logo=npm&label=%40n1ppe%2Fnodeflow&color=CB3837" alt="npm" /></a>
 </p>
@@ -42,9 +43,17 @@ An interactive node graph editor for React, with thin React components on a canv
 
 My portfolio, built with React and Vite and deployed to GitHub Pages, with transitions, a glitch effect and a nodeFlow showcase. [Visit it here](https://n1ppexd.github.io/portfoliosite/).
 
-### Shifter
+### [Shifter](https://store.steampowered.com/app/1683390/Shifter/) · coming to Steam
 
-My solo, in-development gravity-shifting third-person roguelike, built with Unity and C#.
+My solo, in-development third-person action roguelike, built with Unity and C#. Shift the direction of gravity, fight enemies, and run, fly and fall around a procedurally generated dream world, with unique bosses, weapons and skills.
+
+<a href="https://store.steampowered.com/app/1683390/Shifter/">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683390/capsule_616x353.jpg" alt="Shifter on Steam" width="460" />
+</a>
+<br />
+<a href="https://store.steampowered.com/app/1683390/Shifter/"><img src="https://img.shields.io/badge/Wishlist_on_Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Wishlist Shifter on Steam" /></a>
+
+**Tech:** Unity · C# · Procedural generation
 
 ## 🎮 Game development
 
