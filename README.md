@@ -33,7 +33,7 @@ I'm a game developer and information technology student with lots of experience 
 
 ## 🎮 Game development
 <details>
-  <summary><b>Projects</b>See my projects</summary>
+  <summary><b>Projects</b></summary>
 
 
 | Project | What I did | Links |
@@ -44,6 +44,7 @@ I'm a game developer and information technology student with lots of experience 
 | **Nuclear Fall** (Pelifarmi, 2023) | Post-apocalyptic dice game with procedurally generated hexagon terrain world. | [Code](https://github.com/N1ppexd/NuclearWinterCode) · [Play](https://n1ppe.itch.io/nuclear-fall) |
 
 </details>
+
 ## 📊 GitHub activity
 
 <p align="center">
