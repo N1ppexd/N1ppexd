@@ -43,8 +43,8 @@ I'm a game developer and information technology student with lots of experience 
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=N1ppexd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=N1ppexd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=N1ppexd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=N1ppexd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
 </p>
 
 <p align="center">
