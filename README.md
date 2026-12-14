@@ -32,6 +32,9 @@ I'm a game developer and information technology student with lots of experience 
 </p>
 
 ## 🎮 Game development
+<details>
+  <summary><b>Projects</b>See my projects</summary>
+
 
 | Project | What I did | Links |
 | --- | --- | --- |
@@ -40,6 +43,7 @@ I'm a game developer and information technology student with lots of experience 
 | **Getting Rid Of It** (Pelifarmi, 2023) | A game where you have to get rid of a body without getting caught! | [Code](https://github.com/N1ppexd/GettingRidOfItCode) · [Play](https://n1ppe.itch.io/getting-rid-of-it) |
 | **Nuclear Fall** (Pelifarmi, 2023) | Post-apocalyptic dice game with procedurally generated hexagon terrain world. | [Code](https://github.com/N1ppexd/NuclearWinterCode) · [Play](https://n1ppe.itch.io/nuclear-fall) |
 
+</details>
 ## 📊 GitHub activity
 
 <p align="center">
