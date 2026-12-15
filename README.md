@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/N1ppexd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Game+developer+%C2%B7+Unity+%26+C%23;Building+nodeFlow%2C+a+graph+editor+for+React;IT+student+who+loves+procedural+generation;TypeScript%2C+React+and+React+Native;Agentic engineering" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Game+developer+%C2%B7+Unity+%26+C%23;Building+nodeFlow%2C+a+graph+editor+for+React;IT+student+who+loves+procedural+generation;TypeScript%2C+React+and+React+Native;Agentic+engineering" alt="Typing intro" />
   </a>
 </p>
 
